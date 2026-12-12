@@ -1,0 +1,93 @@
+/* Meet Our Team */
+.team {
+   padding: 6rem 2rem;
+   background: var(--dark);
+   color: white;
+   text-align: center;
+}
+
+.team h2 {
+   color: white;
+}
+
+.team-grid {
+   display: flex;
+   justify-content: center;
+   gap: 2rem;
+   flex-wrap: wrap;
+   margin-top: 3rem;
+}
+
+.team-member {
+   width: 100%;
+   max-width: 340px;
+}
+
+.team-photo {
+   position: relative;
+   aspect-ratio: 4 / 5;
+   overflow: hidden;
+   border-radius: 15px;
+   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+   outline: none;
+}
+
+.team-photo img {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   display: block;
+   transition: opacity 0.5s ease, transform 0.6s ease;
+}
+
+/* Grading por cima; some no hover/foco/toque para mostrar a cor original */
+.team-photo .photo-grad {
+   opacity: 1;
+}
+
+.team-photo:hover .photo-grad,
+.team-photo:focus .photo-grad {
+   opacity: 0;
+}
+
+.team-photo:hover img,
+.team-photo:focus img {
+   transform: scale(1.03);
+}
+
+.team-name {
+   margin-top: 1.2rem;
+   font-size: 1.3rem;
+   color: var(--accent);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 0.6rem;
+}
+
+.team-linkedin {
+   color: white;
+   font-size: 1.4rem;
+   line-height: 1;
+   display: inline-flex;
+   transition: color 0.3s, transform 0.3s;
+}
+
+.team-linkedin:hover {
+   color: var(--accent);
+   transform: translateY(-2px);
+}
+
+.team-role {
+   margin-top: 0.3rem;
+   font-size: 0.95rem;
+   opacity: 0.85;
+}
+
+@media (max-width: 767px) {
+   .team-member {
+      max-width: 300px;
+   }
+}

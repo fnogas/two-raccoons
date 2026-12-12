@@ -84,6 +84,10 @@
         "demos.podcast": "Podcast",
         "demos.audio": "Narrative",
 
+        "team.title": "Meet Our Team",
+        "team.fernanda.role": "Head of Content & Storytelling",
+        "team.ozz.role": "Head of Moving Image & Audio",
+
         "contact.title": "Let's Create Together!",
         "contact.service.voice": "Voice Over",
         "contact.service.translation": "Translation/Localization",
@@ -188,6 +192,10 @@
         "demos.cartoon": "Desenhos animados",
         "demos.podcast": "Podcast",
         "demos.audio": "Narração",
+
+        "team.title": "Conheça o Time",
+        "team.fernanda.role": "Diretora de Conteúdo e Narrativa",
+        "team.ozz.role": "Diretor Criativo de Audiovisual",
 
         "contact.title": "Vamos Criar Juntos!",
         "contact.service.voice": "Voz",
