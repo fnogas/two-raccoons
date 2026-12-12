@@ -1,22 +1,16 @@
 
 /* About Section */
-.about {
-   padding: 6rem 2rem;
-   max-width: 1200px;
-   margin: 0 auto;
-}
-
 .about-content {
    display: grid;
    grid-template-columns: 1fr 1fr;
    gap: 4rem;
-   margin-top: 3rem;
 }
 
 .about-text h3 {
-   font-size: 2rem;
+   font-size: 1.25rem;
+   line-height: 1.4;
    margin-bottom: 1.5rem;
-   color: var(-- secondary);
+   color: var(--secondary);
 }
 
 .about-text p {
@@ -30,12 +24,8 @@
        grid-template-columns: 1fr;
    }
 
-   .about{
-       padding: 4rem 2rem;
-   }
-
-   .about-text h3 {
-      font-size: 1.55rem;
+   .about-text p {
+      text-align: left;
    }
    
    
