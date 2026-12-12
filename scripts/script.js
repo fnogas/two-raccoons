@@ -38,6 +38,19 @@ document.addEventListener('DOMContentLoaded', function() {
         burger.classList.toggle('toggle');
     });
 
+    // Fecha o menu mobile ao clicar em um link
+    navLinks.forEach(item => {
+        const link = item.querySelector('a');
+        if (!link) return;
+        link.addEventListener('click', () => {
+            if (nav.classList.contains('nav-active')) {
+                nav.classList.remove('nav-active');
+                burger.classList.remove('toggle');
+                navLinks.forEach(li => { li.style.animation = ''; });
+            }
+        });
+    });
+
    
 
     // Scroll Animation

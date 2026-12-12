@@ -3,7 +3,6 @@
 .services {
    background: var(--dark);
    color: white;
-   padding: 4rem 2rem 2rem;
 }
 
 .service-card p {
@@ -14,7 +13,6 @@
    display: grid;
    grid-template-columns: repeat(3, 1fr); /* 3 colunas */
    gap: 2rem; /* Espaçamento entre os cards */
-   margin-top: 3rem; /* Espaçamento acima da grade */
 }
 
 /* Responsividade */
@@ -61,7 +59,8 @@
 }
 
 .card-front h3 {
-   color: #8B3FCA; /* Cor roxa para o h3 */
+   color: var(--secondary);
+   font-size: 1.15rem;
 }
 
 .card-back {

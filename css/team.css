@@ -1,6 +1,5 @@
 /* Meet Our Team */
 .team {
-   padding: 6rem 2rem;
    background: var(--dark);
    color: white;
    text-align: center;
@@ -15,7 +14,6 @@
    justify-content: center;
    gap: 2rem;
    flex-wrap: wrap;
-   margin-top: 3rem;
 }
 
 .team-member {
@@ -59,7 +57,7 @@
 
 .team-name {
    margin-top: 1.2rem;
-   font-size: 1.3rem;
+   font-size: 1.15rem;
    color: var(--accent);
    display: flex;
    align-items: center;

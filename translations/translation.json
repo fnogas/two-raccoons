@@ -7,6 +7,7 @@
         "header.about": "About Us",
         "header.services": "Services",
         "header.voice-demos": "Voice Demos",
+        "header.team": "Our Team",
         "header.contact": "Contact",
         "header.language.en": "EN",
         "header.language.pt": "PT",
@@ -103,7 +104,7 @@
         "contact.send": "Send Message",
 
         "footer.newsletter": "Sign up to our Newsletter",
-        "footer.copyright": "© 2025 Two Raccoons Studio. All rights reserved.",
+        "footer.copyright": "© 2026 Two Raccoons Studio. All rights reserved.",
         "footer.privacy": "Privacy Policy"
         
 
@@ -117,6 +118,7 @@
         "header.about": "Sobre Nós",
         "header.services": "Serviços",
         "header.voice-demos": "Demos de Voz",
+        "header.team": "Nosso Time",
         "header.contact": "Contato",
         "header.language.en": "EN",
         "header.language.pt": "PT",
@@ -212,7 +214,7 @@
         "contact.send": "Enviar",
 
         "footer.newsletter": "Inscreva-se na nossa Newsletter",
-        "footer.copyright": "© 2025 Two Raccoons Studio. Todos os direitos reservados.",
+        "footer.copyright": "© 2026 Two Raccoons Studio. Todos os direitos reservados.",
         "footer.privacy": "Política de Privacidade"
     }
 }

@@ -13,6 +13,10 @@
    transition: transform 0.3s;
 }
 
+.timeline-item h3 {
+   font-size: 1.15rem;
+}
+
 .timeline-item:hover {
    transform: translateY(-5px);
    background: var(--gradient); /* Cor de fundo ao passar o mouse (gradiente) */

@@ -2,7 +2,6 @@
 
 /* Voice Demos Section */
 .demos {
-   padding: 6rem 2rem;
    background: var(--light);
 }
 
@@ -45,7 +44,7 @@
 .demo-card h3 {
    color: var(--primary);
    margin-bottom: 0.5rem;
-   font-size: 1.1rem;
+   font-size: 1.15rem;
    position: relative;
    z-index: 1;
 }
