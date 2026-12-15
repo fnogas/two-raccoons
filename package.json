@@ -1,0 +1,11 @@
+{
+  "name": "two-raccoons",
+  "private": true,
+  "description": "Two Raccoons static site. Local dev server only; the site deploys as plain static files.",
+  "scripts": {
+    "dev": "browser-sync start --server --files \"*.html, css/**/*, scripts/**/*, translations/**/*, assets/**/*\" --no-notify --port 3000"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
