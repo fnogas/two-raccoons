@@ -90,10 +90,21 @@
    transition: background-color 0.5s;
 }
 
-.service-card:hover .card-front {
+/* Hover só em dispositivos com mouse; no toque, a classe .is-active (scripts/script.js) alterna o estado */
+@media (hover: hover) {
+   .service-card:hover .card-front {
+      transform: rotateY(180deg);
+   }
+
+   .service-card:hover .card-back {
+      transform: rotateY(360deg);
+   }
+}
+
+.service-card.is-active .card-front {
    transform: rotateY(180deg);
 }
 
-.service-card:hover .card-back {
+.service-card.is-active .card-back {
    transform: rotateY(360deg);
 }

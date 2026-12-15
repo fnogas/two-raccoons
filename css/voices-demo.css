@@ -36,7 +36,18 @@
    overflow: hidden;
 }
 
-.demo-card:hover {
+@media (hover: hover) {
+   .demo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+   }
+
+   .demo-card:hover::before {
+      opacity: 1;
+   }
+}
+
+.demo-card.is-active {
    transform: translateY(-5px);
    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
 }
@@ -87,7 +98,7 @@
    z-index: 0;
 }
 
-.demo-card:hover::before {
+.demo-card.is-active::before {
    opacity: 1;
 }
 

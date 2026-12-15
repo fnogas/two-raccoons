@@ -46,6 +46,32 @@ document.addEventListener('DOMContentLoaded', function() {
 
    
 
+    // Toque (mobile): o 1º toque aplica o efeito de hover, o 2º toque
+    // (ou tocar em qualquer outro lugar) desfaz, como sair do hover no desktop
+    const touchToggleSelector = '.service-card, .team-photo, .demo-card, .timeline-item';
+    if (window.matchMedia('(hover: none)').matches) {
+        document.addEventListener('click', (e) => {
+            const card = e.target.closest(touchToggleSelector);
+            const interactive = e.target.closest('a, button, audio, input, select, textarea');
+
+            // Link/botão dentro de um card já ativo: deixa o clique seguir normalmente
+            if (card && interactive && card.contains(interactive) && card.classList.contains('is-active')) {
+                return;
+            }
+
+            document.querySelectorAll(touchToggleSelector + '.is-active').forEach(el => {
+                if (el !== card) el.classList.remove('is-active');
+            });
+
+            if (!card) return;
+            // Botões de play nos cards de demo funcionam sem precisar ativar o card antes
+            if (interactive && card.classList.contains('demo-card')) return;
+            // Num card virado, o link do verso não deve disparar antes do card abrir
+            if (interactive && !card.classList.contains('is-active')) e.preventDefault();
+            card.classList.toggle('is-active');
+        });
+    }
+
     // Scroll Animation
     const sections = document.querySelectorAll('section');
     const options = {

@@ -17,7 +17,15 @@
    font-size: 1.15rem;
 }
 
-.timeline-item:hover {
+@media (hover: hover) {
+   .timeline-item:hover {
+      transform: translateY(-5px);
+      background: var(--gradient);
+      color: #fff;
+   }
+}
+
+.timeline-item.is-active {
    transform: translateY(-5px);
    background: var(--gradient); /* Cor de fundo ao passar o mouse (gradiente) */
    color: #fff; /* Muda a cor do texto para branco para melhor contraste */

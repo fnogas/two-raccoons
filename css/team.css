@@ -45,13 +45,23 @@
    opacity: 1;
 }
 
-.team-photo:hover .photo-grad,
-.team-photo:focus .photo-grad {
+@media (hover: hover) {
+   .team-photo:hover .photo-grad {
+      opacity: 0;
+   }
+
+   .team-photo:hover img {
+      transform: scale(1.03);
+   }
+}
+
+.team-photo.is-active .photo-grad,
+.team-photo:focus-visible .photo-grad {
    opacity: 0;
 }
 
-.team-photo:hover img,
-.team-photo:focus img {
+.team-photo.is-active img,
+.team-photo:focus-visible img {
    transform: scale(1.03);
 }
 
