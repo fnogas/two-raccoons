@@ -9,13 +9,6 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 500);
     }, 2000);
 
-    // Cursor Personalizado
-    const cursor = document.querySelector('.raccoon-cursor');
-    document.addEventListener('mousemove', (e) => {
-        cursor.style.left = e.clientX + 'px';
-        cursor.style.top = e.clientY + 'px';
-    });
-
     // Menu Mobile
     const burger = document.querySelector('.burger');
     const nav = document.querySelector('.nav-links');

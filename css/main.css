@@ -103,17 +103,6 @@ body {
     }
 }
 
-/* Cursor Personalizado */
-.raccoon-cursor {
-    width: 20px;
-    height: 20px;
-    background: url('assets/raccoon-cursor.png') no-repeat center/contain;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    transition: transform 0.1s;
-}
-
 /* Formas Geométricas */
 .creative-shapes .shape {
     position: fixed;
