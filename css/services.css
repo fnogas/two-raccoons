@@ -108,3 +108,33 @@
 .service-card.is-active .card-back {
    transform: rotateY(360deg);
 }
+
+/* Bullets do verso: mesma animação dos links do menu mobile (navLinkFade em main.css),
+   em cascata e reiniciada a cada vez que o card vira */
+.card-back li {
+   opacity: 0;
+}
+
+@media (hover: hover) {
+   .service-card:hover .card-back li {
+      animation: navLinkFade 0.5s ease var(--bullet-delay, 0.3s) forwards;
+   }
+}
+
+.service-card.is-active .card-back li {
+   animation: navLinkFade 0.5s ease var(--bullet-delay, 0.3s) forwards;
+}
+
+.card-back li:nth-child(1) { --bullet-delay: 0.3s; }
+.card-back li:nth-child(2) { --bullet-delay: calc(0.3s + 1s / 7); }
+.card-back li:nth-child(3) { --bullet-delay: calc(0.3s + 2s / 7); }
+.card-back li:nth-child(4) { --bullet-delay: calc(0.3s + 3s / 7); }
+.card-back li:nth-child(5) { --bullet-delay: calc(0.3s + 4s / 7); }
+.card-back li:nth-child(6) { --bullet-delay: calc(0.3s + 5s / 7); }
+
+@media (prefers-reduced-motion: reduce) {
+   .card-back li {
+      opacity: 1;
+      animation: none !important;
+   }
+}
